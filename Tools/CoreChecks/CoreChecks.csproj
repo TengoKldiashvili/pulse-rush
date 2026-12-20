@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <Target Name="RequireUnityAssemblies" BeforeTargets="ResolveReferences"
+          Condition="!Exists('$(UnityContents)/Managed/UnityEngine/UnityEngine.CoreModule.dll')">
+    <Error Text="Set -p:UnityContents to the Unity 6 Editor's Unity.app/Contents or Editor/Data directory." />
+  </Target>
+  <ItemGroup>
+    <Compile Include="../../Assets/PulseRush/Runtime/AdPacing.cs;../../Assets/PulseRush/Runtime/SaveStore.cs;../../Assets/PulseRush/Runtime/ObstacleMath.cs"/>
+    <Compile Include="../../Assets/PulseRush/Tests/EditMode/CoreRulesTests.cs"/>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(UnityContents)/Managed/UnityEngine/UnityEngine.CoreModule.dll</HintPath></Reference>
+    <Reference Include="nunit.framework"><HintPath>$(UnityContents)/Resources/PackageManager/BuiltInPackages/com.unity.ext.nunit/net40/unity-custom/nunit.framework.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

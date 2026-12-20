@@ -1,0 +1,6 @@
+{
+  "name": "PulseRush.PlayTests",
+  "rootNamespace": "PulseRush.Tests",
+  "references": ["PulseRush.Runtime", "UnityEngine.UI"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

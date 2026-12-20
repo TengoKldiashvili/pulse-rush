@@ -1,0 +1,7 @@
+{
+  "name": "PulseRush.EditTests",
+  "rootNamespace": "PulseRush.Tests",
+  "references": ["PulseRush.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

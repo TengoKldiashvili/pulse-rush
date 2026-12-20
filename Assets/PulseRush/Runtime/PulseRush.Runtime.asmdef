@@ -1,0 +1,12 @@
+{
+  "name": "PulseRush.Runtime",
+  "rootNamespace": "PulseRush",
+  "references": ["UnityEngine.UI"],
+  "versionDefines": [
+    {
+      "name": "com.google.ads.mobile",
+      "expression": "[11.6.0,12.0.0)",
+      "define": "PULSE_ADMOB"
+    }
+  ]
+}
